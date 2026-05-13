@@ -1,0 +1,28 @@
+__pycache__/
+*.pyc
+.DS_Store
+.claude/
+.idea
+/media/
+.pytest_cache
+myenv/
+venv/
+# Secrets: ignore real env files; keep template tracked
+.env
+.env.*
+!.env.example
+*.serviceaccount.*
+
+# Development tools
+.coverage
+coverage.xml
+htmlcov/
+.mypy_cache/
+.bandit
+pylint-report.txt
+bandit-report.json
+junit.xml
+
+# IDE
+.vscode/launch.json
+.vscode/tasks.json
